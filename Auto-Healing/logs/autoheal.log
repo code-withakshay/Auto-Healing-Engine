@@ -1,0 +1,223 @@
+2026-03-27T10:36:01.071+05:30  WARN 21472 --- [Playwright-autoheal] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13h20m13s132ms902µs900ns).
+2026-03-27T11:06:26.338+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] c.autoheal.controller.HealingController  : POST /api/heal — user_id: gsdsg, company_code: jbe7
+2026-03-27T11:06:26.396+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : ==== HEALING START — User: gsdsg, Company: jbe7, URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login ====
+2026-03-27T11:06:26.419+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Total steps: 19
+2026-03-27T11:06:37.207+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (1/19): await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login')
+2026-03-27T11:06:38.560+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:06:38.563+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (2/19): await page.getByRole('textbox', { name: 'Username' }).click()
+2026-03-27T11:06:39.988+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:06:39.991+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (3/19): await page.getByRole('textbox', { name: 'Username' }).fill('Admin')
+2026-03-27T11:06:40.282+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:06:40.283+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (4/19): await page.getByRole('textbox', { name: 'Password' }).click()
+2026-03-27T11:06:40.575+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:06:40.576+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (5/19): await page.getByRole('textbox', { name: 'Password' }).fill('admin123')
+2026-03-27T11:06:40.842+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:06:40.842+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (6/19): await page.getByRole('button', { name: 'Login' }).click()
+2026-03-27T11:06:42.759+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:06:42.760+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (7/19): await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index')
+2026-03-27T11:06:43.868+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:06:43.870+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (8/19): await page.getByRole('link', { name: 'User' }).click()
+2026-03-27T11:07:14.431+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   DOM check: exists=false, count=0
+2026-03-27T11:07:14.432+05:30  WARN 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   Locator NOT found in DOM — fetching DOM locators for AI healing
+2026-03-27T11:07:15.086+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   DOM locators found: 23 — trying AI + brute force
+2026-03-27T11:07:15.101+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Calling AI with 23 DOM locators for: await page.getByRole('link', { name: 'User' }).click()
+2026-03-27T11:07:31.276+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : AI (DOM-based) suggested: await page.getByRole('link', { name: 'My Info' }).click();
+2026-03-27T11:07:31.277+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   AI (DOM) suggested: await page.getByRole('link', { name: 'My Info' }).click();
+2026-03-27T11:07:36.150+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   AI (DOM) ACCEPTED
+2026-03-27T11:07:36.162+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (9/19): await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers')
+2026-03-27T11:07:37.198+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:07:37.198+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (10/19): await page.locator('div').filter({ hasText: /^Username$/ }).nth(2).click()
+2026-03-27T11:07:37.921+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:07:37.924+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (11/19): await page.getByRole('textbox').nth(1).click()
+2026-03-27T11:07:38.211+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:07:38.214+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (12/19): await page.locator('div').filter({ hasText: /^-- Select --$/ }).nth(2).click()
+2026-03-27T11:07:38.702+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:07:38.702+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (13/19): await page.getByRole('button', { name: 'Restart' }).click()
+2026-03-27T11:08:08.963+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   DOM check: exists=false, count=0
+2026-03-27T11:08:08.963+05:30  WARN 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   Locator NOT found in DOM — fetching DOM locators for AI healing
+2026-03-27T11:08:09.012+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   DOM locators found: 25 — trying AI + brute force
+2026-03-27T11:08:09.012+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Calling AI with 25 DOM locators for: await page.getByRole('button', { name: 'Restart' }).click()
+2026-03-27T11:08:09.835+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : AI (DOM-based) suggested: await page.getByRole('button', { name: 'Reset' }).click();
+2026-03-27T11:08:09.838+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   AI (DOM) suggested: await page.getByRole('button', { name: 'Reset' }).click();
+2026-03-27T11:08:10.523+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   AI (DOM) ACCEPTED
+2026-03-27T11:08:10.525+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (14/19): await page.getByRole('button', { name: ' Add' }).click()
+2026-03-27T11:08:11.644+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:08:11.646+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (15/19): await page.getByRole('link', { name: 'PIM' }).click()
+2026-03-27T11:08:13.737+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:08:13.740+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (16/19): await page.getByRole('textbox').nth(2).click()
+2026-03-27T11:08:14.592+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:08:14.594+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (17/19): await page.getByRole('button', { name: 'Find' }).click()
+2026-03-27T11:08:44.878+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   DOM check: exists=false, count=0
+2026-03-27T11:08:44.881+05:30  WARN 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   Locator NOT found in DOM — fetching DOM locators for AI healing
+2026-03-27T11:08:44.914+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   DOM locators found: 33 — trying AI + brute force
+2026-03-27T11:08:44.914+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Calling AI with 33 DOM locators for: await page.getByRole('button', { name: 'Find' }).click()
+2026-03-27T11:09:14.764+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : AI (DOM-based) suggested: await page.getByRole('button', { name: 'Search' }).click();
+2026-03-27T11:09:14.767+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   AI (DOM) suggested: await page.getByRole('button', { name: 'Search' }).click();
+2026-03-27T11:09:15.463+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   AI (DOM) ACCEPTED
+2026-03-27T11:09:15.466+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (18/19): await page.getByRole('link', { name: 'Dashboard' }).click()
+2026-03-27T11:09:16.570+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:09:16.570+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : Executing Step (19/19): await page.getByRole('link', { name: 'My Info' }).click()
+2026-03-27T11:09:20.623+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:09:21.876+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : ==== RESULT: PASS=16, HEALED=3, FAILED=0, SKIPPED=0 ====
+2026-03-27T11:09:23.170+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : DB saved (ID: 46)
+2026-03-27T11:09:23.171+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-6] com.autoheal.service.HealingService      : ==== HEALING DONE ====
+2026-03-27T11:15:30.732+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] c.autoheal.controller.HealingController  : POST /api/heal — user_id: gha, company_code: 23n
+2026-03-27T11:15:30.738+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : ==== HEALING START — User: gha, Company: 23n, URL: http://192.168.1.49:3001/ ====
+2026-03-27T11:15:30.758+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Total steps: 44
+2026-03-27T11:15:43.922+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (1/44): await page.goto('http://192.168.1.49:3001/')
+2026-03-27T11:15:46.048+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:46.048+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (2/44): await page.getByRole('textbox', { name: 'User ID or Username' }).click()
+2026-03-27T11:15:46.840+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:46.840+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (3/44): await page.getByRole('textbox', { name: 'User ID or Username' }).fill('sunny')
+2026-03-27T11:15:47.231+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:47.233+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (4/44): await page.getByRole('textbox', { name: 'Password' }).click()
+2026-03-27T11:15:47.608+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:47.608+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (5/44): await page.getByRole('textbox', { name: 'Password' }).fill('123')
+2026-03-27T11:15:47.976+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:47.977+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (6/44): await page.getByRole('button', { name: 'Log in' }).click()
+2026-03-27T11:15:48.343+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:48.345+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (7/44): await page.getByText('TestGroundOptimize coverage,').click()
+2026-03-27T11:15:52.013+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:52.018+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (8/44): await page.getByText('Reliability Testing').click()
+2026-03-27T11:15:53.517+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:53.517+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (9/44): await page.getByRole('textbox', { name: 'Enter login url' }).click()
+2026-03-27T11:15:55.460+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:55.462+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (10/44): await page.getByRole('textbox', { name: 'Enter login url' }).fill('www.zomato.com')
+2026-03-27T11:15:55.712+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:55.712+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (11/44): await page.getByRole('textbox', { name: 'Enter login url' }).press('ControlOrMeta+a')
+2026-03-27T11:15:56.039+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:56.039+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (12/44): await page.getByRole('textbox', { name: 'Enter login url' }).press('ControlOrMeta+c')
+2026-03-27T11:15:56.374+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:56.374+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (13/44): await page.getByRole('textbox', { name: 'Enter targeted url' }).click()
+2026-03-27T11:15:58.516+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:58.516+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (14/44): await page.getByRole('textbox', { name: 'Enter targeted url' }).fill('www.zomato.com')
+2026-03-27T11:15:58.779+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:15:58.781+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (15/44): await page.getByPlaceholder('e.g. 10').click()
+2026-03-27T11:16:00.549+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:00.549+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (16/44): await page.getByPlaceholder('e.g. 10').fill('10')
+2026-03-27T11:16:00.799+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:00.801+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (17/44): await page.getByPlaceholder('e.g. 20').click()
+2026-03-27T11:16:02.575+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:02.576+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (18/44): await page.getByPlaceholder('e.g. 20').fill('6')
+2026-03-27T11:16:02.826+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:02.826+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (19/44): await page.getByRole('textbox', { name: 'e.g. 30s' }).click()
+2026-03-27T11:16:04.613+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:04.616+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (20/44): await page.getByRole('textbox', { name: 'e.g. 30s' }).fill('10')
+2026-03-27T11:16:04.908+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:04.912+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (21/44): await page.getByRole('button', { name: 'Test' }).click()
+2026-03-27T11:16:06.788+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:06.788+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (22/44): await page.getByRole('textbox', { name: 'Enter login url' }).click()
+2026-03-27T11:16:08.723+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:08.726+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (23/44): await page.getByRole('button', { name: 'Test' }).click()
+2026-03-27T11:16:10.704+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:10.705+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (24/44): await page.getByText('Efficiency Testing').click()
+2026-03-27T11:16:12.730+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:12.733+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (25/44): await page.getByRole('textbox', { name: 'Enter login URL' }).click()
+2026-03-27T11:16:14.737+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:14.738+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (26/44): await page.getByRole('textbox', { name: 'Enter login URL' }).fill('www.zomato.com')
+2026-03-27T11:16:14.993+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:14.999+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (27/44): await page.getByRole('textbox', { name: 'Enter targeted URL' }).click()
+2026-03-27T11:16:16.763+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:16.763+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (28/44): await page.getByRole('textbox', { name: 'Enter targeted URL' }).fill('www.zomato.com')
+2026-03-27T11:16:17.007+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:17.009+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (29/44): await page.getByPlaceholder('Default: 1000').click()
+2026-03-27T11:16:18.807+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:18.808+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (30/44): await page.getByPlaceholder('Default: 1000').fill('487')
+2026-03-27T11:16:19.068+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:19.068+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (31/44): await page.getByPlaceholder('Default: 30').click()
+2026-03-27T11:16:20.851+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:20.851+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (32/44): await page.getByPlaceholder('Default: 30').fill('30')
+2026-03-27T11:16:21.164+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:21.167+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (33/44): await page.getByRole('button', { name: 'Test' }).click()
+2026-03-27T11:16:22.892+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:22.895+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (34/44): await page.getByText('Stability Testing').click()
+2026-03-27T11:16:24.936+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:24.936+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (35/44): await page.getByRole('textbox', { name: 'Enter login url' }).click()
+2026-03-27T11:16:26.972+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:26.974+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (36/44): await page.getByText('Usability Testing').click()
+2026-03-27T11:16:28.968+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:28.970+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (37/44): await page.getByRole('textbox', { name: 'Enter login URL' }).click()
+2026-03-27T11:16:30.942+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:30.944+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (38/44): await page.getByRole('textbox', { name: 'Enter login URL' }).fill('https://www.zomato.com')
+2026-03-27T11:16:31.242+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:31.245+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (39/44): await page.getByRole('textbox', { name: 'Enter login URL' }).press('ControlOrMeta+a')
+2026-03-27T11:16:31.518+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:31.518+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (40/44): await page.getByRole('textbox', { name: 'Enter login URL' }).press('ControlOrMeta+c')
+2026-03-27T11:16:31.787+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:31.789+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (41/44): await page.getByText('Login ID:').click()
+2026-03-27T11:16:32.090+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:32.090+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (42/44): await page.getByRole('textbox', { name: 'Enter targeted URL' }).click()
+2026-03-27T11:16:32.424+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:32.424+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (43/44): await page.getByRole('textbox', { name: 'Enter targeted URL' }).fill('https://www.zomato.com')
+2026-03-27T11:16:32.735+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:32.735+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : Executing Step (44/44): await page.getByRole('button', { name: 'Test' }).click()
+2026-03-27T11:16:33.082+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T11:16:34.398+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : ==== RESULT: PASS=44, HEALED=0, FAILED=0, SKIPPED=0 ====
+2026-03-27T11:16:35.545+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : DB saved (ID: 47)
+2026-03-27T11:16:35.545+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-8] com.autoheal.service.HealingService      : ==== HEALING DONE ====
+2026-03-27T12:05:19.793+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] c.autoheal.controller.HealingController  : POST /api/heal — user_id: nani, company_code: na12
+2026-03-27T12:05:19.860+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : ==== HEALING START — User: nani, Company: na12, URL: https://company.lorri.in/login ====
+2026-03-27T12:05:19.896+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Total steps: 14
+2026-03-27T12:05:32.363+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (1/14): await page.goto('https://company.lorri.in/login')
+2026-03-27T12:05:33.681+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T12:05:33.684+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (2/14): await page.getByRole('textbox', { name: 'Email Address' }).click()
+2026-03-27T12:05:34.164+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T12:05:34.168+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (3/14): await page.getByRole('textbox', { name: 'Email Address' }).fill('user1@test.in')
+2026-03-27T12:05:34.447+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T12:05:34.449+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (4/14): await page.getByRole('textbox', { name: 'Password' }).click()
+2026-03-27T12:05:34.741+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T12:05:34.741+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (5/14): await page.getByRole('textbox', { name: 'Passcode' }).fill('123456')
+2026-03-27T12:06:05.204+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   DOM check: exists=false, count=0
+2026-03-27T12:06:05.212+05:30  WARN 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   Locator NOT found in DOM — fetching DOM locators for AI healing
+2026-03-27T12:06:05.303+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   DOM locators found: 4 — trying AI + brute force
+2026-03-27T12:06:05.305+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Calling AI with 4 DOM locators for: await page.getByRole('textbox', { name: 'Passcode' }).fill('123456')
+2026-03-27T12:06:21.706+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : AI (DOM-based) suggested: await page.getByRole('textbox', { name: 'Password' }).fill('123456');
+2026-03-27T12:06:21.715+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   AI (DOM) suggested: await page.getByRole('textbox', { name: 'Password' }).fill('123456');
+2026-03-27T12:06:22.424+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   AI (DOM) ACCEPTED
+2026-03-27T12:06:22.430+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (6/14): await page.getByRole('button', { name: 'Sign In' }).click()
+2026-03-27T12:06:22.867+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T12:06:22.867+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (7/14): await page.locator('span').filter({ hasText: 'LoRRI Spot' }).click()
+2026-03-27T12:06:26.970+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T12:06:26.970+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (8/14): await page.getByRole('textbox', { name: 'Orinal' }).click()
+2026-03-27T12:06:57.253+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   DOM check: exists=false, count=0
+2026-03-27T12:06:57.253+05:30  WARN 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   Locator NOT found in DOM — fetching DOM locators for AI healing
+2026-03-27T12:06:57.360+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   DOM locators found: 35 — trying AI + brute force
+2026-03-27T12:06:57.363+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Calling AI with 35 DOM locators for: await page.getByRole('textbox', { name: 'Orinal' }).click()
+2026-03-27T12:06:58.165+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : AI (DOM-based) suggested: await page.getByRole('textbox', { name: 'Origin' }).click();
+2026-03-27T12:06:58.165+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   AI (DOM) suggested: await page.getByRole('textbox', { name: 'Origin' }).click();
+2026-03-27T12:06:58.890+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   AI (DOM) ACCEPTED
+2026-03-27T12:06:58.892+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (9/14): await page.getByRole('button', { name: 'Add Recommended Transporters' }).click()
+2026-03-27T12:06:59.377+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T12:06:59.379+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (10/14): await page.getByRole('button', { name: 'shoutdown' }).click()
+2026-03-27T12:07:29.651+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   DOM check: exists=false, count=0
+2026-03-27T12:07:29.652+05:30  WARN 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   Locator NOT found in DOM — fetching DOM locators for AI healing
+2026-03-27T12:07:29.733+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   DOM locators found: 38 — trying AI + brute force
+2026-03-27T12:07:29.734+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Calling AI with 38 DOM locators for: await page.getByRole('button', { name: 'shoutdown' }).click()
+2026-03-27T12:07:30.654+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : AI (DOM-based) suggested: await page.getByRole('button', { name: 'Close' }).click();
+2026-03-27T12:07:30.654+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   AI (DOM) suggested: await page.getByRole('button', { name: 'Close' }).click();
+2026-03-27T12:07:31.344+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   AI (DOM) ACCEPTED
+2026-03-27T12:07:31.344+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (11/14): await page.getByRole('button', { name: 'User' }).click()
+2026-03-27T12:07:33.138+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T12:07:33.140+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (12/14): await page.getByRole('link', { name: 'My Profile', exact: true }).click()
+2026-03-27T12:08:03.417+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   DOM check: exists=false, count=0
+2026-03-27T12:08:03.417+05:30  WARN 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   Locator NOT found in DOM — fetching DOM locators for AI healing
+2026-03-27T12:08:03.478+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   DOM locators found: 44 — trying AI + brute force
+2026-03-27T12:08:03.478+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Calling AI with 44 DOM locators for: await page.getByRole('link', { name: 'My Profile', exact: true }).click()
+2026-03-27T12:08:04.423+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : AI (DOM-based) suggested: await page.getByRole('link', { name: 'My Company Profile' }).click();
+2026-03-27T12:08:04.426+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   AI (DOM) suggested: await page.getByRole('link', { name: 'My Company Profile' }).click();
+2026-03-27T12:08:06.252+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   AI (DOM) ACCEPTED
+2026-03-27T12:08:06.252+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (13/14): await page.getByRole('button', { name: 'User' }).click()
+2026-03-27T12:08:07.797+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T12:08:07.797+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : Executing Step (14/14): await page.getByRole('button', { name: 'Logout' }).click()
+2026-03-27T12:08:09.848+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      :   → PASS
+2026-03-27T12:08:11.166+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : ==== RESULT: PASS=10, HEALED=4, FAILED=0, SKIPPED=0 ====
+2026-03-27T12:08:12.642+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : DB saved (ID: 48)
+2026-03-27T12:08:12.642+05:30  INFO 21472 --- [Playwright-autoheal] [http-nio-9090-exec-10] com.autoheal.service.HealingService      : ==== HEALING DONE ====
+2026-03-27T13:56:07.540+05:30  WARN 21472 --- [Playwright-autoheal] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=55m5s179ms290µs300ns).
+2026-03-27T16:23:22.950+05:30  WARN 21472 --- [Playwright-autoheal] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m13s628ms814µs900ns).
+2026-03-27T17:56:45.268+05:30  INFO 21472 --- [Playwright-autoheal] [RMI TCP Connection(430)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-03-27T17:56:47.188+05:30  INFO 21472 --- [Playwright-autoheal] [RMI TCP Connection(430)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-27T17:56:47.819+05:30  INFO 21472 --- [Playwright-autoheal] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-27T17:56:48.310+05:30  INFO 21472 --- [Playwright-autoheal] [RMI TCP Connection(430)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-27T17:56:48.794+05:30  INFO 21472 --- [Playwright-autoheal] [RMI TCP Connection(430)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-27T17:56:49.002+05:30  INFO 21472 --- [Playwright-autoheal] [RMI TCP Connection(430)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

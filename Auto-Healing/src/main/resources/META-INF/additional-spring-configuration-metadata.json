@@ -1,0 +1,67 @@
+{"properties": [
+  {
+    "name": "runner.base-url",
+    "type": "java.lang.String",
+    "description": "A description for 'runner.base-url'"
+  },
+  {
+    "name": "runner.session-timeout",
+    "type": "java.lang.String",
+    "description": "A description for 'runner.session-timeout'"
+  },
+  {
+    "name": "ai.provider",
+    "type": "java.lang.String",
+    "description": "A description for 'ai.provider'"
+  },
+  {
+    "name": "ai.url",
+    "type": "java.lang.String",
+    "description": "A description for 'ai.url'"
+  },
+  {
+    "name": "ai.model",
+    "type": "java.lang.String",
+    "description": "A description for 'ai.model'"
+  },
+  {
+    "name": "ai.temperature",
+    "type": "java.lang.String",
+    "description": "A description for 'ai.temperature'"
+  },
+  {
+    "name": "healing.max-retry",
+    "type": "java.lang.String",
+    "description": "A description for 'healing.max-retry'"
+  },
+  {
+    "name": "ai.timeout",
+    "type": "java.lang.String",
+    "description": "A description for 'ai.timeout'"
+  },
+  {
+    "name": "healing.verify-after-heal",
+    "type": "java.lang.String",
+    "description": "A description for 'healing.verify-after-heal'"
+  },
+  {
+    "name": "healing.skip-login-page",
+    "type": "java.lang.String",
+    "description": "A description for 'healing.skip-login-page'"
+  },
+  {
+    "name": "playwright.headed",
+    "type": "java.lang.String",
+    "description": "A description for 'playwright.headed'"
+  },
+  {
+    "name": "playwright.wait-after-navigation",
+    "type": "java.lang.String",
+    "description": "A description for 'playwright.wait-after-navigation'"
+  },
+  {
+    "name": "playwright.wait-before-action",
+    "type": "java.lang.String",
+    "description": "A description for 'playwright.wait-before-action'"
+  }
+]}
